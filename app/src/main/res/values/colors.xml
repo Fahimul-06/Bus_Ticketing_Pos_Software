@@ -1,0 +1,26 @@
+<resources>
+    <!-- Vibrant Blue Eye-catching Theme -->
+    <color name="brand_primary">#1E40AF</color> <!-- Strong Blue -->
+    <color name="brand_primary_dark">#1E3A8A</color> <!-- Deep Blue -->
+    <color name="brand_accent">#3B82F6</color> <!-- Bright Blue -->
+    <color name="brand_bg">#EFF6FF</color> <!-- Very Light Blue Background -->
+
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#DBEAFE</color> <!-- Soft Blue Surface -->
+
+    <color name="text_primary">#1E3A8A</color> <!-- Dark Blue Text -->
+    <color name="text_secondary">#60A5FA</color> <!-- Lighter Blue Text -->
+    <color name="text_muted">#64748B</color> <!-- Muted gray text/hint -->
+
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="danger">#EF4444</color>
+
+    <color name="outline_soft">#BFDBFE</color> <!-- Blue Outline -->
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Material Theme Defaults -->
+    <color name="colorPrimary">#2563EB</color>
+    <color name="colorPrimaryDark">#1E40AF</color>
+    <color name="colorAccent">#3B82F6</color>
+</resources>

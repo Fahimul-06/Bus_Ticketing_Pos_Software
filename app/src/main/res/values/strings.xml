@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Bus POS</string>
+    <string name="system_settings">System Settings</string>
+    <string name="device_os">Device OS</string>
+    <string name="open_device_settings">Open Device Settings</string>
+    <string name="backend_connection">Backend Connection</string>
+    <string name="printer_configuration">Printer Configuration</string>
+    <string name="tools_reports">Tools &#38; Reports</string>
+    <string name="passenger_nfc_card">Passenger NFC Card</string>
+    <string name="daily_sales_report">Daily Sales Report</string>
+</resources>
